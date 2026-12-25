@@ -1,0 +1,10 @@
+title: Linh tinh
+description: Ghi chép linh tinh, mỗi hôm một chút.
+lang: vi
+timezone: Asia/Ho_Chi_Minh
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+exclude: [README.md, Gemfile, Gemfile.lock]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
